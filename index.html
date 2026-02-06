@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthchievements - Level Up Your Health!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ===== TOP NAVIGATION BAR ===== -->
+    <nav class="navbar">
+        <div class="nav-logo">
+            <span class="logo-icon">🏆</span>
+            <span class="logo-text">Healthchievements</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link active">Home</a>
+            <a href="portal.html" class="nav-link">Patient Portal</a>
+            <a href="dashboard.html" class="nav-link">Dashboard</a>
+            <a href="tips.html" class="nav-link">Health Tips</a>
+            <a href="#telehealth" class="nav-link">Telehealth</a>
+        </div>
+        <!-- Hamburger menu button for mobile -->
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Level Up</span>
+                <span class="title-line accent">Your Health!</span>
+            </h1>
+            <p class="hero-subtitle">
+                Track your health stats, earn achievements, and unlock a healthier you.
+                Your wellness adventure starts here!
+            </p>
+            <div class="hero-buttons">
+                <a href="signup.html" class="btn btn-primary">Sign Up - It's Free!</a>
+                <a href="login.html" class="btn btn-secondary">Log In</a>
+            </div>
+            <div class="hero-badges">
+                <span class="mini-badge">🌟 1,200+ Players</span>
+                <span class="mini-badge">💪 50+ Achievements</span>
+                <span class="mini-badge">❤️ Trusted by Doctors</span>
+            </div>
+        </div>
+        <div class="hero-graphic">
+            <div class="avatar-card">
+                <div class="avatar-circle">🧑‍⚕️</div>
+                <div class="xp-bar-container">
+                    <div class="xp-bar" id="hero-xp-bar"></div>
+                </div>
+                <p class="xp-label">Health Level 12</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== FEATURES / QUICK LINKS SECTION ===== -->
+    <section class="features" id="features">
+        <h2 class="section-title">Choose Your Quest</h2>
+        <p class="section-subtitle">Pick a path to start your health adventure!</p>
+
+        <div class="features-grid">
+
+            <!-- Card 1: Sign Up / Login -->
+            <a href="signup.html" class="feature-card card-signup">
+                <div class="card-icon">🔑</div>
+                <h3 class="card-title">Create Account</h3>
+                <p class="card-desc">
+                    Sign up or log in to start tracking your health journey and earning XP!
+                </p>
+                <span class="card-badge">+100 XP</span>
+            </a>
+
+            <!-- Card 2: Patient Portal -->
+            <a href="portal.html" class="feature-card card-portal">
+                <div class="card-icon">📋</div>
+                <h3 class="card-title">Patient Portal</h3>
+                <p class="card-desc">
+                    Record your height, weight, BMI, heart rate, sleep patterns, and menstrual cycle.
+                </p>
+                <span class="card-badge">+50 XP per entry</span>
+            </a>
+
+            <!-- Card 3: Dashboard & History -->
+            <a href="dashboard.html" class="feature-card card-dashboard">
+                <div class="card-icon">📊</div>
+                <h3 class="card-title">Dashboard & History</h3>
+                <p class="card-desc">
+                    View your health stats, track progress over time, and see your achievement history.
+                </p>
+                <span class="card-badge">Unlock Charts</span>
+            </a>
+
+            <!-- Card 4: Health Tips -->
+            <a href="tips.html" class="feature-card card-tips">
+                <div class="card-icon">💡</div>
+                <h3 class="card-title">Personalised Health Tips</h3>
+                <p class="card-desc">
+                    Get tips tailored just for you based on your health data and goals.
+                </p>
+                <span class="card-badge">Daily Quests</span>
+            </a>
+
+            <!-- Card 5: Health Direct (External) -->
+            <a href="https://www.healthdirect.gov.au/australian-health-services" target="_blank" rel="noopener noreferrer" class="feature-card card-telehealth">
+                <div class="card-icon">🏥</div>
+                <h3 class="card-title">Health Direct</h3>
+                <p class="card-desc">
+                    Connect with Australian health services and find trusted medical support.
+                </p>
+                <span class="card-badge external-badge">External Link ↗</span>
+            </a>
+
+            <!-- Card 6: National Telemedicine Doctors (External) -->
+            <a href="https://www.nationaltelemedicinedoctors.com/" target="_blank" rel="noopener noreferrer" class="feature-card card-telehealth">
+                <div class="card-icon">👨‍⚕️</div>
+                <h3 class="card-title">National Telemedicine Doctors</h3>
+                <p class="card-desc">
+                    Book online doctor consultations from the comfort of your home.
+                </p>
+                <span class="card-badge external-badge">External Link ↗</span>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- ===== TELEHEALTH PARTNER SECTION ===== -->
+    <section class="telehealth" id="telehealth">
+        <h2 class="section-title">Our Telehealth Partners</h2>
+        <p class="section-subtitle">Trusted medical services just a click away!</p>
+
+        <div class="partner-cards">
+            <div class="partner-card">
+                <div class="partner-icon">🏥</div>
+                <h3>Health Direct Australia</h3>
+                <p>Free health advice and services from the Australian Government.</p>
+                <a href="https://www.healthdirect.gov.au/australian-health-services" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                    Visit Health Direct ↗
+                </a>
+            </div>
+            <div class="partner-card">
+                <div class="partner-icon">👨‍⚕️</div>
+                <h3>National Telemedicine Doctors</h3>
+                <p>Online consultations with qualified doctors, anytime, anywhere.</p>
+                <a href="https://www.nationaltelemedicinedoctors.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                    Visit Telemedicine Doctors ↗
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS SECTION ===== -->
+    <section class="how-it-works">
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-subtitle">Your health journey in 4 simple steps!</p>
+
+        <div class="steps-container">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Sign Up</h3>
+                <p>Create your free account and build your health avatar.</p>
+            </div>
+            <div class="step-arrow">→</div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Log Health Data</h3>
+                <p>Enter your height, weight, heart rate, sleep, and more.</p>
+            </div>
+            <div class="step-arrow">→</div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Earn Achievements</h3>
+                <p>Get XP and badges for every entry and healthy habit.</p>
+            </div>
+            <div class="step-arrow">→</div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <h3>Level Up!</h3>
+                <p>Track your progress and become the healthiest version of you.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-icon">🏆</span>
+                <span class="logo-text">Healthchievements</span>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="signup.html">Sign Up</a>
+                <a href="login.html">Log In</a>
+                <a href="portal.html">Patient Portal</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="tips.html">Health Tips</a>
+            </div>
+            <p class="footer-copy">&copy; 2026 Healthchievements. Level up your health, one step at a time.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
